@@ -85,5 +85,6 @@ hr {
 }
 .attribution{
     margin-top: 2.5rem; 
-    padding-left: 10rem;
+    display: flex;
+    justify-content: center;
 }
